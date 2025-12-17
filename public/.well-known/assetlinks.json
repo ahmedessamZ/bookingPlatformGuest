@@ -1,0 +1,17 @@
+[
+    {
+        "relation": [
+            "delegate_permission/common.handle_all_urls"
+        ],
+        "target": {
+            "namespace": "android_app",
+            "package_name": "com.intcore.Booking",
+            "sha256_cert_fingerprints": [
+                "DA:97:48:0A:A3:DA:3C:48:91:9A:DE:B7:83:64:09:93:A1:5B:9C:57:A2:B0:9F:D5:72:E3:B7:44:58:64:FE:00",
+                "B6:3A:2D:E5:99:28:3D:2B:15:01:15:8C:E1:40:DB:C5:9E:F6:83:BD:F4:14:F4:B6:16:27:FA:3E:D8:38:C7:71",
+                "54:9B:AE:29:C4:9A:72:D2:E2:F1:27:FC:80:8F:93:A5:6E:95:F3:5F:06:EC:CC:66:4B:91:C7:EA:DB:59:90:51",
+                "98:54:78:29:A0:A0:30:E9:0E:70:3F:36:11:14:69:C0:A3:AB:A3:C4:78:00:65:DA:A2:8A:5D:E9:BF:82:A6:58"
+            ]
+        }
+    }
+]

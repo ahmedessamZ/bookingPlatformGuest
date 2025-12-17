@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.intcore.Booking",
+      "sha256_cert_fingerprints": [
+        "DA:97:48:0A:A3:DA:3C:48:91:9A:DE:B7:83:64:09:93:A1:5B:9C:57:A2:B0:9F:D5:72:E3:B7:44:58:64:FE:00"
+      ]
+    }
+  }
+]
